@@ -1,0 +1,20 @@
+[
+  {
+    "id": "medsl",
+    "name": "MIT Election Data and Science Lab",
+    "homepage": "https://electionlab.mit.edu/data",
+    "license": "CC0-1.0",
+    "termsUrl": "https://dataverse.harvard.edu/dataverse/medsl_election_returns",
+    "method": "bulk",
+    "cadence": "yearly",
+    "description": "Certified US election returns by state, 1976–2024 (Harvard Dataverse)."
+  },
+  {
+    "id": "scrapetable",
+    "name": "ScrapeTable (computed)",
+    "homepage": "https://www.scrapetable.com",
+    "license": "CC-BY-4.0",
+    "method": "computed",
+    "description": "Nationwide totals and states carried, summed by us from MIT Election Lab state results."
+  }
+]

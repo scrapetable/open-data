@@ -1,0 +1,25 @@
+{"from_id":"st:election/president-1976","relation":"candidate","to_id":"st:candidate/jimmy-carter","to_name":"Jimmy Carter","qualifier":"Democrat, 50%, elected","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"candidate","to_id":"st:candidate/gerald-ford","to_name":"Gerald Ford","qualifier":"Republican, 48%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"candidate","to_id":null,"to_name":"Eugene \"Gene\" McCarthy","qualifier":"Independent, 0.8%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"winner","to_id":"st:candidate/jimmy-carter","to_name":"Jimmy Carter","qualifier":null,"source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--alabama","to_name":"1976 Alabama Presidential Election","qualifier":"Jimmy Carter, 55.7%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--alaska","to_name":"1976 Alaska Presidential Election","qualifier":"Gerald Ford, 57.9%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--arizona","to_name":"1976 Arizona Presidential Election","qualifier":"Gerald Ford, 56.4%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--arkansas","to_name":"1976 Arkansas Presidential Election","qualifier":"Jimmy Carter, 65%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--california","to_name":"1976 California Presidential Election","qualifier":"Gerald Ford, 49.7%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--colorado","to_name":"1976 Colorado Presidential Election","qualifier":"Gerald Ford, 54%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--connecticut","to_name":"1976 Connecticut Presidential Election","qualifier":"Gerald Ford, 51.9%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--delaware","to_name":"1976 Delaware Presidential Election","qualifier":"Jimmy Carter, 52%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--district-of-columbia","to_name":"1976 District of Columbia Presidential Election","qualifier":"Jimmy Carter, 81.6%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--florida","to_name":"1976 Florida Presidential Election","qualifier":"Jimmy Carter, 51.9%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--georgia","to_name":"1976 Georgia Presidential Election","qualifier":"Jimmy Carter, 66.9%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--hawaii","to_name":"1976 Hawaii Presidential Election","qualifier":"Jimmy Carter, 50.6%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--idaho","to_name":"1976 Idaho Presidential Election","qualifier":"Gerald Ford, 59.9%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--illinois","to_name":"1976 Illinois Presidential Election","qualifier":"Gerald Ford, 50.1%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--indiana","to_name":"1976 Indiana Presidential Election","qualifier":"Gerald Ford, 53.3%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--iowa","to_name":"1976 Iowa Presidential Election","qualifier":"Gerald Ford, 49.5%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--kansas","to_name":"1976 Kansas Presidential Election","qualifier":"Gerald Ford, 52.5%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--kentucky","to_name":"1976 Kentucky Presidential Election","qualifier":"Jimmy Carter, 52.8%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--louisiana","to_name":"1976 Louisiana Presidential Election","qualifier":"Jimmy Carter, 51.8%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--maine","to_name":"1976 Maine Presidential Election","qualifier":"Gerald Ford, 48.9%","source_id":"medsl"}
+{"from_id":"st:election/president-1976","relation":"has_part","to_id":"st:election/president-1976--maryland","to_name":"1976 Maryland Presidential Election","qualifier":"Jimmy Carter, 53%","source_id":"medsl"}

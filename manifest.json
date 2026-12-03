@@ -1,6 +1,6 @@
 {
   "version": "2026-12-02",
-  "createdAt": "2026-12-03T04:26:02.555Z",
+  "createdAt": "2026-12-03T04:56:35.277Z",
   "readme": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/readme.md",
   "topics": [
     {
@@ -91,6 +91,85 @@
           "table": "links",
           "path": "opendata/2026-12-02/cars/links.csv.gz",
           "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/cars/links.csv.gz"
+        }
+      ]
+    },
+    {
+      "topic": "elections",
+      "updatedAt": "2026-12-03T04:47:46.425Z",
+      "sources": [
+        {
+          "id": "medsl",
+          "name": "MIT Election Data and Science Lab",
+          "license": "CC0-1.0",
+          "homepage": "https://electionlab.mit.edu/data"
+        },
+        {
+          "id": "scrapetable",
+          "name": "ScrapeTable (computed)",
+          "license": "CC-BY-4.0",
+          "homepage": "https://www.scrapetable.com"
+        }
+      ],
+      "excluded": {
+        "claims": 0,
+        "links": 0,
+        "reason": "Facts and links from sources without an open license (license \"source-terms\") are not included."
+      },
+      "files": [
+        {
+          "name": "entities.jsonl.gz",
+          "bytes": 82068,
+          "sha256": "66bd44430a1f03683e30f9cf47c30d394fa6594e5222dcaa10edf4f7fa85a1cd",
+          "rows": 2793,
+          "table": "entities",
+          "path": "opendata/2026-12-02/elections/entities.jsonl.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/elections/entities.jsonl.gz"
+        },
+        {
+          "name": "entities.csv.gz",
+          "bytes": 71987,
+          "sha256": "4d655dc529d978bc7f35610105703ca93b5ad187f89bfdae6856f3509ec83935",
+          "rows": 2793,
+          "table": "entities",
+          "path": "opendata/2026-12-02/elections/entities.csv.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/elections/entities.csv.gz"
+        },
+        {
+          "name": "claims.jsonl.gz",
+          "bytes": 228941,
+          "sha256": "39965e4f69bf12e4a2254fd5aa852615caa540a6868cfff2f820e33e84bd4577",
+          "rows": 20735,
+          "table": "claims",
+          "path": "opendata/2026-12-02/elections/claims.jsonl.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/elections/claims.jsonl.gz"
+        },
+        {
+          "name": "claims.csv.gz",
+          "bytes": 212341,
+          "sha256": "08cde8609b67ef566d3aaeaa76b8c15fbe3a87f2b7ffdb1473649f748628a2d0",
+          "rows": 20735,
+          "table": "claims",
+          "path": "opendata/2026-12-02/elections/claims.csv.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/elections/claims.csv.gz"
+        },
+        {
+          "name": "links.jsonl.gz",
+          "bytes": 192885,
+          "sha256": "5ce998f07b7a2b78e727eb4eb9ed296f11849e19b1444694ed8a6b8be1fe3c01",
+          "rows": 14067,
+          "table": "links",
+          "path": "opendata/2026-12-02/elections/links.jsonl.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/elections/links.jsonl.gz"
+        },
+        {
+          "name": "links.csv.gz",
+          "bytes": 172699,
+          "sha256": "19436b6dacb7ec2a627fd1f3abb84a7caa178ad9e96094523203d935df255d56",
+          "rows": 14067,
+          "table": "links",
+          "path": "opendata/2026-12-02/elections/links.csv.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/elections/links.csv.gz"
         }
       ]
     },

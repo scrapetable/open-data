@@ -1,6 +1,6 @@
 # ScrapeTable Open Data
 
-Open, sourced data on **movies, cars, store brands and sports**, from [ScrapeTable](https://www.scrapetable.com/open-data).
+Open, sourced data on **cars, US elections, store brands, movies and sports**, from [ScrapeTable](https://www.scrapetable.com/open-data).
 Every fact carries its source, the exact source URL, the date we checked it, and its license.
 
 **Latest: [v2026-12-02](https://github.com/scrapetable/open-data/releases/tag/v2026-12-02)** · [Browse on the web](https://www.scrapetable.com/open-data) · [API](https://www.scrapetable.com/api/v1) · [MCP server](https://www.scrapetable.com/mcp) · [llms.txt](https://www.scrapetable.com/llms.txt)
@@ -8,6 +8,7 @@ Every fact carries its source, the exact source URL, the date we checked it, and
 | Topic | Entities | Facts (claims) | Links | Size (JSONL.gz) | Sources |
 |---|---:|---:|---:|---:|---|
 | cars | 1,715 | 42,329 | 3,140 | 594 KB | ScrapeTable (computed), EPA fueleconomy.gov, NHTSA, Wikipedia |
+| elections | 2,793 | 20,735 | 14,067 | 504 KB | MIT Election Data and Science Lab, ScrapeTable (computed) |
 | locations | 28 | 1,089 | 0 | 15 KB | ScrapeTable Maps Search, Publix's official store locator, via All the Places (run 2026-11-21-13-32-33) |
 | movies | 316,039 | 2,098,260 | 3,207,273 | 115.1 MB | Wikidata, ScrapeTable (computed) |
 | sports | 19,524 | 0 | 0 | 552 KB | — |
@@ -52,7 +53,7 @@ Every entity also has a live page with JSON-LD, plus `.json` and `.md` versions:
 
 Each claim has its own license, in the `license` column:
 
-- `CC0-1.0` — no rights reserved (most movie facts, from Wikidata).
+- `CC0-1.0` — no rights reserved (movie facts from Wikidata, election results from the MIT Election Lab).
 - `public-domain` — US government works (EPA, NHTSA).
 - `CC-BY-4.0` — ScrapeTable's own counts and rankings. Credit "ScrapeTable" with a link to https://www.scrapetable.com.
 - `CC-BY-SA-4.0` — from Wikipedia. Credit and share alike.
