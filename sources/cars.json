@@ -1,0 +1,38 @@
+[
+  {
+    "id": "scrapetable",
+    "name": "ScrapeTable (computed)",
+    "homepage": "https://www.scrapetable.com",
+    "license": "CC-BY-4.0",
+    "method": "computed",
+    "description": "Counts and rankings we compute from EPA and NHTSA records."
+  },
+  {
+    "id": "epa-fueleconomy",
+    "name": "EPA fueleconomy.gov",
+    "homepage": "https://www.fueleconomy.gov/feg/download.shtml",
+    "license": "public-domain",
+    "method": "bulk",
+    "cadence": "monthly",
+    "description": "US vehicle models, engines and fuel economy."
+  },
+  {
+    "id": "nhtsa",
+    "name": "NHTSA",
+    "homepage": "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
+    "license": "public-domain",
+    "method": "bulk",
+    "cadence": "monthly",
+    "description": "US vehicle recalls, complaints and safety ratings (bulk flat files)."
+  },
+  {
+    "id": "wikipedia",
+    "name": "Wikipedia",
+    "homepage": "https://en.wikipedia.org",
+    "license": "CC-BY-SA-4.0",
+    "termsUrl": "https://en.wikipedia.org/wiki/Wikipedia:Copyrights",
+    "method": "api",
+    "cadence": "monthly",
+    "description": "Short summaries and links. Share-alike: kept out of CC0 dumps."
+  }
+]

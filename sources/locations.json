@@ -1,0 +1,20 @@
+[
+  {
+    "id": "scrapetable-maps",
+    "name": "ScrapeTable Maps Search",
+    "homepage": "https://www.scrapetable.com",
+    "license": "CC-BY-4.0",
+    "method": "scrape",
+    "cadence": "monthly",
+    "description": "Public business listings collected with ScrapeTable, matched to official store pages and counted by us."
+  },
+  {
+    "id": "brand-store-locator",
+    "name": "Publix's official store locator, via All the Places (run 2026-11-21-13-32-33)",
+    "homepage": "https://alltheplaces.xyz",
+    "license": "CC-BY-4.0",
+    "method": "scrape",
+    "cadence": "monthly",
+    "description": "Store list from the brand’s own locator; counts and state totals computed by ScrapeTable."
+  }
+]

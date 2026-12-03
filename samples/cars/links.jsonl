@@ -1,0 +1,25 @@
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--adx","to_name":"Acura ADX","qualifier":"2025–2026","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--cl","to_name":"Acura CL","qualifier":"1997–2003","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--ilx","to_name":"Acura ILX","qualifier":"2013–2022","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--integra","to_name":"Acura Integra","qualifier":"1986–2026","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--legend","to_name":"Acura Legend","qualifier":"1986–1995","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--mdx","to_name":"Acura MDX","qualifier":"2001–2026","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--nsx","to_name":"Acura NSX","qualifier":"1991–2022","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--rdx","to_name":"Acura RDX","qualifier":"2007–2026","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--rl","to_name":"Acura RL","qualifier":"1996–2012","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--rlx","to_name":"Acura RLX","qualifier":"2014–2020","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--rsx","to_name":"Acura RSX","qualifier":"2002–2006","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--slx","to_name":"Acura SLX","qualifier":"1996–1999","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--tl","to_name":"Acura TL","qualifier":"1995–2014","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--tlx","to_name":"Acura TLX","qualifier":"2015–2025","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--tsx","to_name":"Acura TSX","qualifier":"2004–2014","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--vigor","to_name":"Acura Vigor","qualifier":"1992–1994","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/acura","relation":"makes_model","to_id":"st:car_model/acura--zdx","to_name":"Acura ZDX","qualifier":"2010–2026","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/alfa-romeo","relation":"makes_model","to_id":"st:car_model/alfa-romeo--164","to_name":"Alfa Romeo 164","qualifier":"1991–1995","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/alfa-romeo","relation":"makes_model","to_id":"st:car_model/alfa-romeo--4c","to_name":"Alfa Romeo 4C","qualifier":"2015–2020","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/alfa-romeo","relation":"makes_model","to_id":"st:car_model/alfa-romeo--giulia","to_name":"Alfa Romeo Giulia","qualifier":"2017–2026","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/alfa-romeo","relation":"makes_model","to_id":"st:car_model/alfa-romeo--gt","to_name":"Alfa Romeo GT","qualifier":"1984–1985","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/alfa-romeo","relation":"makes_model","to_id":"st:car_model/alfa-romeo--gtv","to_name":"Alfa Romeo GTV","qualifier":"1986–1987","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/alfa-romeo","relation":"makes_model","to_id":"st:car_model/alfa-romeo--milano","to_name":"Alfa Romeo Milano","qualifier":"1987–1989","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/alfa-romeo","relation":"makes_model","to_id":"st:car_model/alfa-romeo--spider","to_name":"Alfa Romeo Spider","qualifier":"1984–2009","source_id":"epa-fueleconomy"}
+{"from_id":"st:car_make/alfa-romeo","relation":"makes_model","to_id":"st:car_model/alfa-romeo--stelvio","to_name":"Alfa Romeo Stelvio","qualifier":"2018–2026","source_id":"epa-fueleconomy"}

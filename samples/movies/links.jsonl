@@ -1,0 +1,25 @@
+{"from_id":"st:movie/-1895","relation":"directed_by","to_id":"st:person/filoteo-alberini","to_name":"Filoteo Alberini","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1895","relation":"cast_member","to_id":"st:person/victor-emmanuel-iii-of-italy","to_name":"Victor Emmanuel III of Italy","qualifier":"self","source_id":"wikidata"}
+{"from_id":"st:movie/-1895","relation":"cast_member","to_id":null,"to_name":"Elena of Montenegro","qualifier":"self","source_id":"wikidata"}
+{"from_id":"st:movie/-1914","relation":"directed_by","to_id":"st:person/vladimir-kasyanov","to_name":"Vladimir Kasyanov","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1914","relation":"produced_by","to_id":"st:person/alexander-drankov","to_name":"Alexander Drankov","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1914","relation":"production_company","to_id":null,"to_name":"A. Drankov & Co.","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1922-q42413226","relation":"directed_by","to_id":"st:person/vladimir-gardin","to_name":"Vladimir Gardin","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1922-q42413226","relation":"cinematography_by","to_id":"st:person/boris-zavelev","to_name":"Boris Zavelev","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1922-q42413226","relation":"cast_member","to_id":"st:person/oleg-frelikh","to_name":"Oleg Frelikh","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1922-q42413226","relation":"cast_member","to_id":"st:person/zoya-barantsevich","to_name":"Zoya Barantsevich","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1922-q42413226","relation":"cast_member","to_id":null,"to_name":"Iona Talanov","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1922-q42413226","relation":"cast_member","to_id":null,"to_name":"Vasily Kovrigin","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1922-q42413226","relation":"production_company","to_id":"st:studio/all-ukrainian-photo-cinema-administration","to_name":"All-Ukrainian Photo-Cinema Administration","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1922-q42413226","relation":"production_company","to_id":"st:studio/yalta-film-studios","to_name":"Yalta Film Studios","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1922-q42413226","relation":"follows","to_id":"st:movie/a-spectre-haunts-europe-1923","to_name":"A Spectre Haunts Europe","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1922","relation":"directed_by","to_id":"st:person/boris-svetlov","to_name":"Boris Svetlov","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1922","relation":"production_company","to_id":"st:studio/lenfilm","to_name":"Lenfilm","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1925-q119198606","relation":"directed_by","to_id":"st:person/yuri-tarich","to_name":"Yuri Tarich","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1925-q119198606","relation":"directed_by","to_id":"st:person/yevgeni-ivanov-barkov","to_name":"Yevgeni Ivanov-Barkov","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1925-q119198606","relation":"written_by","to_id":"st:person/yuri-tarich","to_name":"Yuri Tarich","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1925-q119198606","relation":"cast_member","to_id":"st:person/tatyana-barysheva","to_name":"Tatyana Barysheva","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1925-q119198606","relation":"cast_member","to_id":"st:person/aleksandr-zhukov","to_name":"Aleksandr Zhukov","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1925-q119198606","relation":"production_company","to_id":"st:studio/state-committee-for-cinematography","to_name":"State Committee for Cinematography","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1925","relation":"directed_by","to_id":"st:person/sergei-yutkevich","to_name":"Sergei Yutkevich","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:movie/-1925","relation":"written_by","to_id":"st:person/sergei-yutkevich","to_name":"Sergei Yutkevich","qualifier":null,"source_id":"wikidata"}

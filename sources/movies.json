@@ -1,0 +1,20 @@
+[
+  {
+    "id": "wikidata",
+    "name": "Wikidata",
+    "homepage": "https://www.wikidata.org",
+    "license": "CC0-1.0",
+    "termsUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+    "method": "bulk",
+    "cadence": "monthly",
+    "description": "Structured facts from the Wikimedia community, pulled in bulk via the QLever SPARQL endpoint."
+  },
+  {
+    "id": "scrapetable",
+    "name": "ScrapeTable (computed)",
+    "homepage": "https://www.scrapetable.com",
+    "license": "CC-BY-4.0",
+    "method": "computed",
+    "description": "Numbers we compute from other facts, such as box office ranks and credit counts."
+  }
+]

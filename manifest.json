@@ -1,0 +1,323 @@
+{
+  "version": "2026-12-02",
+  "createdAt": "2026-12-03T04:26:02.555Z",
+  "readme": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/readme.md",
+  "topics": [
+    {
+      "topic": "cars",
+      "updatedAt": "2026-11-30T16:48:19.500Z",
+      "sources": [
+        {
+          "id": "scrapetable",
+          "name": "ScrapeTable (computed)",
+          "license": "CC-BY-4.0",
+          "homepage": "https://www.scrapetable.com"
+        },
+        {
+          "id": "epa-fueleconomy",
+          "name": "EPA fueleconomy.gov",
+          "license": "public-domain",
+          "homepage": "https://www.fueleconomy.gov/feg/download.shtml"
+        },
+        {
+          "id": "nhtsa",
+          "name": "NHTSA",
+          "license": "public-domain",
+          "homepage": "https://www.nhtsa.gov/nhtsa-datasets-and-apis"
+        },
+        {
+          "id": "wikipedia",
+          "name": "Wikipedia",
+          "license": "CC-BY-SA-4.0",
+          "homepage": "https://en.wikipedia.org"
+        }
+      ],
+      "excluded": {
+        "claims": 0,
+        "links": 0,
+        "reason": "Facts and links from sources without an open license (license \"source-terms\") are not included."
+      },
+      "files": [
+        {
+          "name": "entities.jsonl.gz",
+          "bytes": 108606,
+          "sha256": "488db2c2c864f8f8b05062cde41187a9068a767ed128eb54dac3a8bd80bad4ea",
+          "rows": 1715,
+          "table": "entities",
+          "path": "opendata/2026-12-02/cars/entities.jsonl.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/cars/entities.jsonl.gz"
+        },
+        {
+          "name": "entities.csv.gz",
+          "bytes": 101755,
+          "sha256": "16ad8222ae3486d6636185d01ec9d066cbf80b1e044359468edd8719e5cd8b46",
+          "rows": 1715,
+          "table": "entities",
+          "path": "opendata/2026-12-02/cars/entities.csv.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/cars/entities.csv.gz"
+        },
+        {
+          "name": "claims.jsonl.gz",
+          "bytes": 449450,
+          "sha256": "644772115867d13381f4e1cb7e1f413647bf52164f24fafedfbe455ed8c3fdf8",
+          "rows": 42329,
+          "table": "claims",
+          "path": "opendata/2026-12-02/cars/claims.jsonl.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/cars/claims.jsonl.gz"
+        },
+        {
+          "name": "claims.csv.gz",
+          "bytes": 383658,
+          "sha256": "f066e64e1bfdb0a3cf09a15f6d16b9b20d54a875941efe9f828cd79f43d2ac8d",
+          "rows": 42329,
+          "table": "claims",
+          "path": "opendata/2026-12-02/cars/claims.csv.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/cars/claims.csv.gz"
+        },
+        {
+          "name": "links.jsonl.gz",
+          "bytes": 35510,
+          "sha256": "078b2151f812a05ae41d376662bc1d99beae5256f2bef92e33e140c8c4c3d3e8",
+          "rows": 3140,
+          "table": "links",
+          "path": "opendata/2026-12-02/cars/links.jsonl.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/cars/links.jsonl.gz"
+        },
+        {
+          "name": "links.csv.gz",
+          "bytes": 33531,
+          "sha256": "bbdc7bb4be8f2a829ccea38bd34a13dcafdb7d1d937d36980d164ecda82b4131",
+          "rows": 3140,
+          "table": "links",
+          "path": "opendata/2026-12-02/cars/links.csv.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/cars/links.csv.gz"
+        }
+      ]
+    },
+    {
+      "topic": "locations",
+      "updatedAt": "2026-12-02T22:34:21.732Z",
+      "sources": [
+        {
+          "id": "scrapetable-maps",
+          "name": "ScrapeTable Maps Search",
+          "license": "CC-BY-4.0",
+          "homepage": "https://www.scrapetable.com"
+        },
+        {
+          "id": "brand-store-locator",
+          "name": "Publix's official store locator, via All the Places (run 2026-11-21-13-32-33)",
+          "license": "CC-BY-4.0",
+          "homepage": "https://alltheplaces.xyz"
+        }
+      ],
+      "excluded": {
+        "claims": 1,
+        "links": 0,
+        "reason": "Facts and links from sources without an open license (license \"source-terms\") are not included."
+      },
+      "files": [
+        {
+          "name": "entities.jsonl.gz",
+          "bytes": 2288,
+          "sha256": "6c6a9e37277cf78da05829d1a7825550cda40245c01c4abc6030472f6be3a95b",
+          "rows": 28,
+          "table": "entities",
+          "path": "opendata/2026-12-02/locations/entities.jsonl.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/locations/entities.jsonl.gz"
+        },
+        {
+          "name": "entities.csv.gz",
+          "bytes": 2158,
+          "sha256": "2da1737a4bfa7dcdfbc6880522a64c90a00d353846eba67c602aa59c3788b5d6",
+          "rows": 28,
+          "table": "entities",
+          "path": "opendata/2026-12-02/locations/entities.csv.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/locations/entities.csv.gz"
+        },
+        {
+          "name": "claims.jsonl.gz",
+          "bytes": 12861,
+          "sha256": "589ae4f1ec977dc1749007901c9565a859adb6ce9531c5e52cb2cfa132cd9ffe",
+          "rows": 1089,
+          "table": "claims",
+          "path": "opendata/2026-12-02/locations/claims.jsonl.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/locations/claims.jsonl.gz"
+        },
+        {
+          "name": "claims.csv.gz",
+          "bytes": 11714,
+          "sha256": "7c8366c90f3076f4c78591503af6d0cb36567ad419f9f50c3c651d115809c025",
+          "rows": 1089,
+          "table": "claims",
+          "path": "opendata/2026-12-02/locations/claims.csv.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/locations/claims.csv.gz"
+        },
+        {
+          "name": "links.jsonl.gz",
+          "bytes": 20,
+          "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+          "rows": 0,
+          "table": "links",
+          "path": "opendata/2026-12-02/locations/links.jsonl.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/locations/links.jsonl.gz"
+        },
+        {
+          "name": "links.csv.gz",
+          "bytes": 68,
+          "sha256": "cf2459a424c3890062f86120c75a4d3039b04254d9a01c97a146ca748cac36f1",
+          "rows": 0,
+          "table": "links",
+          "path": "opendata/2026-12-02/locations/links.csv.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/locations/links.csv.gz"
+        }
+      ]
+    },
+    {
+      "topic": "movies",
+      "updatedAt": "2026-11-30T07:36:05.846Z",
+      "sources": [
+        {
+          "id": "wikidata",
+          "name": "Wikidata",
+          "license": "CC0-1.0",
+          "homepage": "https://www.wikidata.org"
+        },
+        {
+          "id": "scrapetable",
+          "name": "ScrapeTable (computed)",
+          "license": "CC-BY-4.0",
+          "homepage": "https://www.scrapetable.com"
+        }
+      ],
+      "excluded": {
+        "claims": 0,
+        "links": 0,
+        "reason": "Facts and links from sources without an open license (license \"source-terms\") are not included."
+      },
+      "files": [
+        {
+          "name": "entities.jsonl.gz",
+          "bytes": 18732940,
+          "sha256": "a1bc0a667df63ea8b84eb0533b61e919eef8749f04d563b238ce2fa0bc5b4296",
+          "rows": 316039,
+          "table": "entities",
+          "path": "opendata/2026-12-02/movies/entities.jsonl.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/movies/entities.jsonl.gz"
+        },
+        {
+          "name": "entities.csv.gz",
+          "bytes": 17389735,
+          "sha256": "5d5c027ccb18415350ca5e03adf4c2ed4430ef378aeb6017fd6adb886a6760b6",
+          "rows": 316039,
+          "table": "entities",
+          "path": "opendata/2026-12-02/movies/entities.csv.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/movies/entities.csv.gz"
+        },
+        {
+          "name": "claims.jsonl.gz",
+          "bytes": 28312520,
+          "sha256": "6c3c7316ece84e585dd4332fb3c557164060cfd7af10b4ba1fb911ba12a0f8a1",
+          "rows": 2098260,
+          "table": "claims",
+          "path": "opendata/2026-12-02/movies/claims.jsonl.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/movies/claims.jsonl.gz"
+        },
+        {
+          "name": "claims.csv.gz",
+          "bytes": 25892857,
+          "sha256": "17dd8f4ab15b11562cbae3ade7e6ea3eeeeab827926484968dce698e50264a15",
+          "rows": 2098260,
+          "table": "claims",
+          "path": "opendata/2026-12-02/movies/claims.csv.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/movies/claims.csv.gz"
+        },
+        {
+          "name": "links.jsonl.gz",
+          "bytes": 68023133,
+          "sha256": "ab5d5ae798eb8869a07b775a8fedae7e95d8c4e8659f4d2d45fd5f3ab203eb35",
+          "rows": 3207273,
+          "table": "links",
+          "path": "opendata/2026-12-02/movies/links.jsonl.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/movies/links.jsonl.gz"
+        },
+        {
+          "name": "links.csv.gz",
+          "bytes": 63199523,
+          "sha256": "5e8c51d354695417ec9c0447470c6fc1aca54b3b7507c75623f9a6ed5b929b4b",
+          "rows": 3207273,
+          "table": "links",
+          "path": "opendata/2026-12-02/movies/links.csv.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/movies/links.csv.gz"
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "updatedAt": "2026-12-01T05:18:54.965Z",
+      "sources": [],
+      "excluded": {
+        "claims": 342689,
+        "links": 35070,
+        "reason": "Facts and links from sources without an open license (license \"source-terms\") are not included."
+      },
+      "files": [
+        {
+          "name": "entities.jsonl.gz",
+          "bytes": 552054,
+          "sha256": "75a76df77b71156611ca7ec6b8126ae40d3b3cf1e98a7add21787524ead60ea8",
+          "rows": 19524,
+          "table": "entities",
+          "path": "opendata/2026-12-02/sports/entities.jsonl.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/sports/entities.jsonl.gz"
+        },
+        {
+          "name": "entities.csv.gz",
+          "bytes": 481506,
+          "sha256": "79cb86b9ca3c5374695c8ddf76e2987f478a612a935cde57473a7bd23fa76e2c",
+          "rows": 19524,
+          "table": "entities",
+          "path": "opendata/2026-12-02/sports/entities.csv.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/sports/entities.csv.gz"
+        },
+        {
+          "name": "claims.jsonl.gz",
+          "bytes": 20,
+          "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+          "rows": 0,
+          "table": "claims",
+          "path": "opendata/2026-12-02/sports/claims.jsonl.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/sports/claims.jsonl.gz"
+        },
+        {
+          "name": "claims.csv.gz",
+          "bytes": 86,
+          "sha256": "69dfcb1d7f8294f46d14f575e082e7965dc888103a342bc4a4a4de694f64c562",
+          "rows": 0,
+          "table": "claims",
+          "path": "opendata/2026-12-02/sports/claims.csv.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/sports/claims.csv.gz"
+        },
+        {
+          "name": "links.jsonl.gz",
+          "bytes": 20,
+          "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+          "rows": 0,
+          "table": "links",
+          "path": "opendata/2026-12-02/sports/links.jsonl.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/sports/links.jsonl.gz"
+        },
+        {
+          "name": "links.csv.gz",
+          "bytes": 68,
+          "sha256": "cf2459a424c3890062f86120c75a4d3039b04254d9a01c97a146ca748cac36f1",
+          "rows": 0,
+          "table": "links",
+          "path": "opendata/2026-12-02/sports/links.csv.gz",
+          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-02/sports/links.csv.gz"
+        }
+      ]
+    }
+  ],
+  "release": "https://github.com/scrapetable/open-data/releases/tag/v2026-12-02"
+}
