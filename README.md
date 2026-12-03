@@ -1,17 +1,22 @@
 # ScrapeTable Open Data
 
-Open, sourced data on **cars, US elections, store brands, movies and sports**, from [ScrapeTable](https://www.scrapetable.com/open-data).
+Open, sourced data on **cars, US elections, government, history, store brands, movies, permits, research, sports and weather**, from [ScrapeTable](https://www.scrapetable.com/open-data).
 Every fact carries its source, the exact source URL, the date we checked it, and its license.
 
-**Latest: [v2026-12-02](https://github.com/scrapetable/open-data/releases/tag/v2026-12-02)** · [Browse on the web](https://www.scrapetable.com/open-data) · [API](https://www.scrapetable.com/api/v1) · [MCP server](https://www.scrapetable.com/mcp) · [llms.txt](https://www.scrapetable.com/llms.txt)
+**Latest: [v2026-12-03](https://github.com/scrapetable/open-data/releases/tag/v2026-12-03)** · [Browse on the web](https://www.scrapetable.com/open-data) · [API](https://www.scrapetable.com/api/v1) · [MCP server](https://www.scrapetable.com/mcp) · [llms.txt](https://www.scrapetable.com/llms.txt)
 
 | Topic | Entities | Facts (claims) | Links | Size (JSONL.gz) | Sources |
 |---|---:|---:|---:|---:|---|
 | cars | 1,715 | 42,329 | 3,140 | 594 KB | ScrapeTable (computed), EPA fueleconomy.gov, NHTSA, Wikipedia |
 | elections | 2,793 | 20,735 | 14,067 | 504 KB | MIT Election Data and Science Lab, ScrapeTable (computed) |
+| government | 2,023 | 35,479 | 6,935 | 952 KB | Federal Register, ScrapeTable (computed) |
+| history | 7,196 | 34,795 | 31,061 | 1.4 MB | Wikidata, ScrapeTable (computed) |
 | locations | 28 | 1,089 | 0 | 15 KB | ScrapeTable Maps Search, Publix's official store locator, via All the Places (run 2026-11-21-13-32-33) |
 | movies | 316,039 | 2,098,260 | 3,207,273 | 115.1 MB | Wikidata, ScrapeTable (computed) |
+| permits | 738 | 23,242 | 2,068 | 260 KB | Census Building Permits Survey, ScrapeTable (computed) |
+| research | 3,000 | 70,602 | 12,943 | 1.4 MB | OpenAlex, ScrapeTable (computed) |
 | sports | 19,524 | 0 | 0 | 552 KB | — |
+| weather | 60 | 19,833 | 196 | 165 KB | NOAA GHCN-Daily, ScrapeTable (computed) |
 
 Sports stats come from sources without an open license, so only the team and player records are here, not the stats. See [Licenses](#licenses).
 
@@ -20,19 +25,19 @@ Sports stats come from sources without an open license, so only the team and pla
 Files are on the [release page](https://github.com/scrapetable/open-data/releases/latest), as gzipped JSON Lines and gzipped CSV. Each topic has three tables:
 
 ```sh
-curl -LO https://github.com/scrapetable/open-data/releases/download/v2026-12-02/movies-entities.jsonl.gz
-curl -LO https://github.com/scrapetable/open-data/releases/download/v2026-12-02/cars-claims.csv.gz
+curl -LO https://github.com/scrapetable/open-data/releases/download/v2026-12-03/movies-entities.jsonl.gz
+curl -LO https://github.com/scrapetable/open-data/releases/download/v2026-12-03/cars-claims.csv.gz
 ```
 
 ```python
 import pandas as pd
-claims = pd.read_csv("https://github.com/scrapetable/open-data/releases/download/v2026-12-02/cars-claims.csv.gz")
+claims = pd.read_csv("https://github.com/scrapetable/open-data/releases/download/v2026-12-03/cars-claims.csv.gz")
 claims[claims.property == "combined_mpg"].head()
 ```
 
 ```sql
 -- DuckDB
-SELECT name, path FROM read_json_auto('https://github.com/scrapetable/open-data/releases/download/v2026-12-02/movies-entities.jsonl.gz') WHERE type = 'person' LIMIT 10;
+SELECT name, path FROM read_json_auto('https://github.com/scrapetable/open-data/releases/download/v2026-12-03/movies-entities.jsonl.gz') WHERE type = 'person' LIMIT 10;
 ```
 
 Not sure what's inside? Look at [`samples/`](samples) (first 25 rows of every table) and [`manifest.json`](manifest.json) (row counts, sizes, sha256).
@@ -62,6 +67,6 @@ Facts from sources without an open license are left out of these files. More: [h
 
 ## Cite
 
-> ScrapeTable Open Data, version 2026-12-02. https://www.scrapetable.com/open-data
+> ScrapeTable Open Data, version 2026-12-03. https://www.scrapetable.com/open-data
 
 See [CITATION.cff](CITATION.cff). Found a wrong fact? [Open an issue](https://github.com/scrapetable/open-data/issues) with the entity ID.

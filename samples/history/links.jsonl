@@ -1,0 +1,25 @@
+{"from_id":"st:event/10-august-insurrection","relation":"location","to_id":null,"to_name":"Tuileries Palace","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/10-august-insurrection","relation":"location","to_id":null,"to_name":"Paris","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/10-august-insurrection","relation":"country","to_id":null,"to_name":"France","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/10-august-insurrection","relation":"part_of","to_id":"st:event/french-revolution","to_name":"French Revolution","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/10-october-2022-missile-strikes-on-ukraine","relation":"location","to_id":null,"to_name":"Odesa","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/10-october-2022-missile-strikes-on-ukraine","relation":"location","to_id":null,"to_name":"Kyiv","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/10-october-2022-missile-strikes-on-ukraine","relation":"location","to_id":null,"to_name":"Lviv","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/10-october-2022-missile-strikes-on-ukraine","relation":"location","to_id":null,"to_name":"Kharkiv","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/10-october-2022-missile-strikes-on-ukraine","relation":"location","to_id":null,"to_name":"Dnipro","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/10-october-2022-missile-strikes-on-ukraine","relation":"country","to_id":null,"to_name":"Ukraine","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/10-october-2022-missile-strikes-on-ukraine","relation":"participant","to_id":null,"to_name":"Russian Armed Forces","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/10-october-2022-missile-strikes-on-ukraine","relation":"part_of","to_id":"st:event/russian-strikes-against-ukrainian-infrastructure","to_name":"Russian strikes against Ukrainian infrastructure","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/1066-granada-anti-jewish-massacre","relation":"country","to_id":null,"to_name":"Taifa of Granada","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/11-april-2007-algiers-bombings","relation":"location","to_id":null,"to_name":"Algiers","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/11-april-2007-algiers-bombings","relation":"country","to_id":null,"to_name":"Algeria","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/11-april-2007-algiers-bombings","relation":"participant","to_id":null,"to_name":"al-Qaeda in the Islamic Maghreb","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/11-september-1922-revolution","relation":"country","to_id":null,"to_name":"Greece","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/1113-1115-balearic-islands-expedition","relation":"location","to_id":null,"to_name":"Taifa of Majorca","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/1113-1115-balearic-islands-expedition","relation":"part_of","to_id":"st:event/crusades","to_name":"Crusades","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/1113-1115-balearic-islands-expedition","relation":"part_of","to_id":null,"to_name":"Almoravid conquest of al-Andalus","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/1138-aleppo-earthquake","relation":"country","to_id":null,"to_name":"Abbasid Caliphate","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/1138-aleppo-earthquake","relation":"country","to_id":null,"to_name":"Byzantine Empire","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/1139-ganja-earthquake","relation":"country","to_id":null,"to_name":"Azerbaijan","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/1257-samalas-eruption","relation":"location","to_id":null,"to_name":"Samalas","qualifier":null,"source_id":"wikidata"}
+{"from_id":"st:event/1257-samalas-eruption","relation":"location","to_id":null,"to_name":"Rinjani","qualifier":null,"source_id":"wikidata"}

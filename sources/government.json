@@ -1,0 +1,20 @@
+[
+  {
+    "id": "federal-register",
+    "name": "Federal Register",
+    "homepage": "https://www.federalregister.gov",
+    "license": "public-domain",
+    "termsUrl": "https://www.federalregister.gov/reader-aids/using-federalregister-gov/understanding-the-federal-register-and-copyright",
+    "method": "api",
+    "cadence": "daily",
+    "description": "The daily journal of the US Government (National Archives / GPO): agency rules, proposed rules, notices and presidential documents since 1994, via its public API."
+  },
+  {
+    "id": "scrapetable",
+    "name": "ScrapeTable (computed)",
+    "homepage": "https://www.scrapetable.com",
+    "license": "CC-BY-4.0",
+    "method": "computed",
+    "description": "All-years totals, summed by us from Federal Register counts per year."
+  }
+]

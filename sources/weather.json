@@ -1,0 +1,20 @@
+[
+  {
+    "id": "noaa-ghcn",
+    "name": "NOAA GHCN-Daily",
+    "homepage": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+    "license": "public-domain",
+    "termsUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+    "method": "bulk",
+    "cadence": "monthly",
+    "description": "Daily high and low temperature, precipitation and snowfall from US weather stations (Global Historical Climatology Network, NOAA NCEI)."
+  },
+  {
+    "id": "scrapetable",
+    "name": "ScrapeTable (computed)",
+    "homepage": "https://www.scrapetable.com",
+    "license": "CC-BY-4.0",
+    "method": "computed",
+    "description": "Monthly normals, yearly totals and the warming trend, computed by us from NOAA GHCN-Daily observations."
+  }
+]

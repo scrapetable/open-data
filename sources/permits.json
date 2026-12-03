@@ -1,0 +1,20 @@
+[
+  {
+    "id": "census-bps",
+    "name": "Census Building Permits Survey",
+    "homepage": "https://www.census.gov/construction/bps/",
+    "license": "public-domain",
+    "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+    "method": "bulk",
+    "cadence": "monthly",
+    "description": "New privately-owned housing units authorized by building permits, by state, metro area and permit-issuing place (bulk ASCII files)."
+  },
+  {
+    "id": "scrapetable",
+    "name": "ScrapeTable (computed)",
+    "homepage": "https://www.scrapetable.com",
+    "license": "CC-BY-4.0",
+    "method": "computed",
+    "description": "Ranks, year-over-year changes and shares computed by us from Census Building Permits Survey figures."
+  }
+]

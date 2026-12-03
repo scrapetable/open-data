@@ -1,0 +1,25 @@
+{"from_id":"st:weather_station/albuquerque-nm","relation":"measured_in","to_id":null,"to_name":"Albuquerque, New Mexico","qualifier":null,"source_id":"noaa-ghcn"}
+{"from_id":"st:weather_station/anchorage-ak","relation":"measured_in","to_id":null,"to_name":"Anchorage, Alaska","qualifier":null,"source_id":"noaa-ghcn"}
+{"from_id":"st:weather_station/atlanta-ga","relation":"measured_in","to_id":null,"to_name":"Atlanta, Georgia","qualifier":null,"source_id":"noaa-ghcn"}
+{"from_id":"st:weather_station/austin-tx","relation":"measured_in","to_id":null,"to_name":"Austin, Texas","qualifier":null,"source_id":"noaa-ghcn"}
+{"from_id":"st:weather_station/austin-tx","relation":"same_state","to_id":"st:weather_station/houston-tx","to_name":"Houston, TX weather","qualifier":null,"source_id":"scrapetable"}
+{"from_id":"st:weather_station/austin-tx","relation":"same_state","to_id":"st:weather_station/san-antonio-tx","to_name":"San Antonio, TX weather","qualifier":null,"source_id":"scrapetable"}
+{"from_id":"st:weather_station/austin-tx","relation":"same_state","to_id":"st:weather_station/dallas-tx","to_name":"Dallas, TX weather","qualifier":null,"source_id":"scrapetable"}
+{"from_id":"st:weather_station/austin-tx","relation":"same_state","to_id":"st:weather_station/fort-worth-tx","to_name":"Fort Worth, TX weather","qualifier":null,"source_id":"scrapetable"}
+{"from_id":"st:weather_station/austin-tx","relation":"same_state","to_id":"st:weather_station/el-paso-tx","to_name":"El Paso, TX weather","qualifier":null,"source_id":"scrapetable"}
+{"from_id":"st:weather_station/austin-tx","relation":"same_state","to_id":"st:weather_station/corpus-christi-tx","to_name":"Corpus Christi, TX weather","qualifier":null,"source_id":"scrapetable"}
+{"from_id":"st:weather_station/bakersfield-ca","relation":"measured_in","to_id":null,"to_name":"Bakersfield, California","qualifier":null,"source_id":"noaa-ghcn"}
+{"from_id":"st:weather_station/bakersfield-ca","relation":"same_state","to_id":"st:weather_station/los-angeles-ca","to_name":"Los Angeles, CA weather","qualifier":null,"source_id":"scrapetable"}
+{"from_id":"st:weather_station/bakersfield-ca","relation":"same_state","to_id":"st:weather_station/san-diego-ca","to_name":"San Diego, CA weather","qualifier":null,"source_id":"scrapetable"}
+{"from_id":"st:weather_station/bakersfield-ca","relation":"same_state","to_id":"st:weather_station/san-francisco-ca","to_name":"San Francisco, CA weather","qualifier":null,"source_id":"scrapetable"}
+{"from_id":"st:weather_station/bakersfield-ca","relation":"same_state","to_id":"st:weather_station/fresno-ca","to_name":"Fresno, CA weather","qualifier":null,"source_id":"scrapetable"}
+{"from_id":"st:weather_station/bakersfield-ca","relation":"same_state","to_id":"st:weather_station/sacramento-ca","to_name":"Sacramento, CA weather","qualifier":null,"source_id":"scrapetable"}
+{"from_id":"st:weather_station/bakersfield-ca","relation":"same_state","to_id":"st:weather_station/long-beach-ca","to_name":"Long Beach, CA weather","qualifier":null,"source_id":"scrapetable"}
+{"from_id":"st:weather_station/bakersfield-ca","relation":"same_state","to_id":"st:weather_station/stockton-ca","to_name":"Stockton, CA weather","qualifier":null,"source_id":"scrapetable"}
+{"from_id":"st:weather_station/baltimore-md","relation":"measured_in","to_id":null,"to_name":"Baltimore, Maryland","qualifier":null,"source_id":"noaa-ghcn"}
+{"from_id":"st:weather_station/boston-ma","relation":"measured_in","to_id":null,"to_name":"Boston, Massachusetts","qualifier":null,"source_id":"noaa-ghcn"}
+{"from_id":"st:weather_station/charlotte-nc","relation":"measured_in","to_id":null,"to_name":"Charlotte, North Carolina","qualifier":null,"source_id":"noaa-ghcn"}
+{"from_id":"st:weather_station/charlotte-nc","relation":"same_state","to_id":"st:weather_station/raleigh-nc","to_name":"Raleigh, NC weather","qualifier":null,"source_id":"scrapetable"}
+{"from_id":"st:weather_station/charlotte-nc","relation":"same_state","to_id":"st:weather_station/greensboro-nc","to_name":"Greensboro, NC weather","qualifier":null,"source_id":"scrapetable"}
+{"from_id":"st:weather_station/chicago-il","relation":"measured_in","to_id":null,"to_name":"Chicago, Illinois","qualifier":null,"source_id":"noaa-ghcn"}
+{"from_id":"st:weather_station/cincinnati-oh","relation":"measured_in","to_id":null,"to_name":"Cincinnati, Ohio","qualifier":null,"source_id":"noaa-ghcn"}

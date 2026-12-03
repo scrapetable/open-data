@@ -1,0 +1,25 @@
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/metro-huntsville-al","to_name":"Huntsville, AL","qualifier":"4,519 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/metro-birmingham-al","to_name":"Birmingham, AL","qualifier":"4,219 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/metro-daphne-fairhope-foley-al","to_name":"Daphne-Fairhope-Foley, AL","qualifier":"2,665 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/metro-auburn-opelika-al","to_name":"Auburn-Opelika, AL","qualifier":"1,581 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/metro-mobile-al","to_name":"Mobile, AL","qualifier":"1,102 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/metro-montgomery-al","to_name":"Montgomery, AL","qualifier":"1,073 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/metro-tuscaloosa-al","to_name":"Tuscaloosa, AL","qualifier":"616 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/metro-columbus-ga-al","to_name":"Columbus, GA-AL","qualifier":"605 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/metro-dothan-al","to_name":"Dothan, AL","qualifier":"590 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/metro-decatur-al","to_name":"Decatur, AL","qualifier":"406 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/metro-florence-muscle-shoals-al","to_name":"Florence-Muscle Shoals, AL","qualifier":"400 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/metro-anniston-oxford-al","to_name":"Anniston-Oxford, AL","qualifier":"144 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/metro-gadsden-al","to_name":"Gadsden, AL","qualifier":"123 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/city-huntsville-al","to_name":"Huntsville, AL","qualifier":"1,942 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/city-hoover-al","to_name":"Hoover, AL","qualifier":"724 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/city-auburn-al","to_name":"Auburn, AL","qualifier":"689 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alabama","relation":"has_part","to_id":"st:permit_area/city-madison-al","to_name":"Madison, AL","qualifier":"626 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alaska","relation":"has_part","to_id":"st:permit_area/metro-anchorage-ak","to_name":"Anchorage, AK","qualifier":"297 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/alaska","relation":"has_part","to_id":"st:permit_area/metro-fairbanks-college-ak","to_name":"Fairbanks-College, AK","qualifier":"31 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/arizona","relation":"has_part","to_id":"st:permit_area/metro-phoenix-mesa-chandler-az","to_name":"Phoenix-Mesa-Chandler, AZ","qualifier":"39,699 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/arizona","relation":"has_part","to_id":"st:permit_area/metro-tucson-az","to_name":"Tucson, AZ","qualifier":"4,658 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/arizona","relation":"has_part","to_id":"st:permit_area/metro-lake-havasu-city-kingman-az","to_name":"Lake Havasu City-Kingman, AZ","qualifier":"1,817 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/arizona","relation":"has_part","to_id":"st:permit_area/metro-prescott-valley-prescott-az","to_name":"Prescott Valley-Prescott, AZ","qualifier":"1,718 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/arizona","relation":"has_part","to_id":"st:permit_area/metro-yuma-az","to_name":"Yuma, AZ","qualifier":"1,155 units in 2025","source_id":"census-bps"}
+{"from_id":"st:permit_area/arizona","relation":"has_part","to_id":"st:permit_area/metro-flagstaff-az","to_name":"Flagstaff, AZ","qualifier":"634 units in 2025","source_id":"census-bps"}

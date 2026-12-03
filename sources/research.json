@@ -1,0 +1,20 @@
+[
+  {
+    "id": "openalex",
+    "name": "OpenAlex",
+    "homepage": "https://openalex.org",
+    "license": "CC0-1.0",
+    "termsUrl": "https://openalex.org/about",
+    "method": "api",
+    "cadence": "monthly",
+    "description": "Open catalog of scholarly works, authors and institutions from OurResearch (api.openalex.org)."
+  },
+  {
+    "id": "scrapetable",
+    "name": "ScrapeTable (computed)",
+    "homepage": "https://www.scrapetable.com",
+    "license": "CC-BY-4.0",
+    "method": "computed",
+    "description": "Ranks within these lists, computed by us from OpenAlex counts."
+  }
+]
