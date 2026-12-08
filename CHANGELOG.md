@@ -2,6 +2,21 @@
 
 Every release, newest first. Each topic is released on its own.
 
+## cars 2026-12-08
+Compared with [v2026-12-03](https://github.com/scrapetable/open-data/releases/tag/v2026-12-03).
+
+| Table | Rows | Change |
+|---|---:|---:|
+| entities | 1,715 | 0 |
+| claims | 42,350 | +21 |
+| links | 3,140 | 0 |
+| complaints | 2,201,110 | +2,201,110 |
+| recalls | 222,205 | +222,205 |
+
+**Entities added: 0**
+
+**Entities removed: 0**
+
 ## movies 2026-12-07
 Compared with [v2026-12-03](https://github.com/scrapetable/open-data/releases/tag/v2026-12-03).
 

@@ -1,11 +1,11 @@
 {
-  "version": "2026-12-07",
-  "createdAt": "2026-12-08T02:19:49.719Z",
+  "version": "2026-12-08",
+  "createdAt": "2026-12-08T03:36:05.914Z",
   "readme": "https://github.com/scrapetable/open-data#readme",
   "topics": [
     {
       "topic": "cars",
-      "updatedAt": "2026-11-30T16:48:19.500Z",
+      "updatedAt": "2026-12-08T03:32:47.071Z",
       "sources": [
         {
           "id": "scrapetable",
@@ -40,39 +40,35 @@
       "files": [
         {
           "name": "entities.jsonl.gz",
-          "bytes": 108606,
-          "sha256": "488db2c2c864f8f8b05062cde41187a9068a767ed128eb54dac3a8bd80bad4ea",
+          "bytes": 81334,
+          "sha256": "acd5beb0ba85d9d09361c2fe8f0de36beda5bf1a80849740f62e2f72bda25d0b",
           "rows": 1715,
           "table": "entities",
-          "path": "opendata/2026-12-03/cars/entities.jsonl.gz",
-          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/cars/entities.jsonl.gz"
+          "url": "https://github.com/scrapetable/open-data/releases/download/cars-2026-12-08/cars-entities.jsonl.gz"
         },
         {
           "name": "entities.csv.gz",
-          "bytes": 101755,
-          "sha256": "16ad8222ae3486d6636185d01ec9d066cbf80b1e044359468edd8719e5cd8b46",
+          "bytes": 74534,
+          "sha256": "e9ce1dec81a95f6f1aa4cc495c91fdfae40482e48d2bd159b4bd50ecdfb8663a",
           "rows": 1715,
           "table": "entities",
-          "path": "opendata/2026-12-03/cars/entities.csv.gz",
-          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/cars/entities.csv.gz"
+          "url": "https://github.com/scrapetable/open-data/releases/download/cars-2026-12-08/cars-entities.csv.gz"
         },
         {
           "name": "claims.jsonl.gz",
-          "bytes": 449450,
-          "sha256": "644772115867d13381f4e1cb7e1f413647bf52164f24fafedfbe455ed8c3fdf8",
-          "rows": 42329,
+          "bytes": 449590,
+          "sha256": "e7c6c5855ebb6cb3958a8f45389510105b561268d8d6dfe82006a312314b3a51",
+          "rows": 42350,
           "table": "claims",
-          "path": "opendata/2026-12-03/cars/claims.jsonl.gz",
-          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/cars/claims.jsonl.gz"
+          "url": "https://github.com/scrapetable/open-data/releases/download/cars-2026-12-08/cars-claims.jsonl.gz"
         },
         {
           "name": "claims.csv.gz",
-          "bytes": 383658,
-          "sha256": "f066e64e1bfdb0a3cf09a15f6d16b9b20d54a875941efe9f828cd79f43d2ac8d",
-          "rows": 42329,
+          "bytes": 383792,
+          "sha256": "d5fda74d84d44436984d142a442d71709febf3ae823c3330f2185753da48065b",
+          "rows": 42350,
           "table": "claims",
-          "path": "opendata/2026-12-03/cars/claims.csv.gz",
-          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/cars/claims.csv.gz"
+          "url": "https://github.com/scrapetable/open-data/releases/download/cars-2026-12-08/cars-claims.csv.gz"
         },
         {
           "name": "links.jsonl.gz",
@@ -80,8 +76,7 @@
           "sha256": "078b2151f812a05ae41d376662bc1d99beae5256f2bef92e33e140c8c4c3d3e8",
           "rows": 3140,
           "table": "links",
-          "path": "opendata/2026-12-03/cars/links.jsonl.gz",
-          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/cars/links.jsonl.gz"
+          "url": "https://github.com/scrapetable/open-data/releases/download/cars-2026-12-08/cars-links.jsonl.gz"
         },
         {
           "name": "links.csv.gz",
@@ -89,11 +84,51 @@
           "sha256": "bbdc7bb4be8f2a829ccea38bd34a13dcafdb7d1d937d36980d164ecda82b4131",
           "rows": 3140,
           "table": "links",
-          "path": "opendata/2026-12-03/cars/links.csv.gz",
-          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/cars/links.csv.gz"
+          "url": "https://github.com/scrapetable/open-data/releases/download/cars-2026-12-08/cars-links.csv.gz"
+        },
+        {
+          "name": "entities.parquet",
+          "bytes": 106692,
+          "sha256": "b8b26d1d83bdc1b44d5e50389ae135e0cc9191102c645495828f6f3cdb75fa87",
+          "rows": 1715,
+          "table": "entities",
+          "url": "https://github.com/scrapetable/open-data/releases/download/cars-2026-12-08/cars-entities.parquet"
+        },
+        {
+          "name": "claims.parquet",
+          "bytes": 298467,
+          "sha256": "51739a4ac174add4bd7d80f26d54a45e9c332186af9479a8842daa2fb2039062",
+          "rows": 42350,
+          "table": "claims",
+          "url": "https://github.com/scrapetable/open-data/releases/download/cars-2026-12-08/cars-claims.parquet"
+        },
+        {
+          "name": "links.parquet",
+          "bytes": 41851,
+          "sha256": "bdc363bcd3ccb660c59a75bb088bf58cb14e2c3b63069eac5c7691a7b4f05924",
+          "rows": 3140,
+          "table": "links",
+          "url": "https://github.com/scrapetable/open-data/releases/download/cars-2026-12-08/cars-links.parquet"
+        },
+        {
+          "name": "complaints.parquet",
+          "table": "complaints",
+          "rows": 2201110,
+          "bytes": 281036052,
+          "sha256": "6ee5206ab3607a857fb734473734e1ec87317e98afb5d4c0f0baed11206fbb2c",
+          "url": "https://github.com/scrapetable/open-data/releases/download/cars-2026-12-08/cars-complaints.parquet"
+        },
+        {
+          "name": "recalls.parquet",
+          "table": "recalls",
+          "rows": 222205,
+          "bytes": 4936351,
+          "sha256": "e3748df6f6c94dd2ffebe0c8120854c0b63a062f12ab4f7ffc2e7d8a1aa777e1",
+          "url": "https://github.com/scrapetable/open-data/releases/download/cars-2026-12-08/cars-recalls.parquet"
         }
       ],
-      "release": "v2026-12-03"
+      "version": "2026-12-08",
+      "release": "cars-2026-12-08"
     },
     {
       "topic": "elections",
