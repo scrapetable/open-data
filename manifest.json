@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-03",
-  "createdAt": "2026-12-03T05:18:56.497Z",
-  "readme": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/readme.md",
+  "version": "2026-12-07",
+  "createdAt": "2026-12-08T02:19:49.719Z",
+  "readme": "https://github.com/scrapetable/open-data#readme",
   "topics": [
     {
       "topic": "cars",
@@ -92,7 +92,8 @@
           "path": "opendata/2026-12-03/cars/links.csv.gz",
           "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/cars/links.csv.gz"
         }
-      ]
+      ],
+      "release": "v2026-12-03"
     },
     {
       "topic": "elections",
@@ -171,7 +172,8 @@
           "path": "opendata/2026-12-03/elections/links.csv.gz",
           "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/elections/links.csv.gz"
         }
-      ]
+      ],
+      "release": "v2026-12-03"
     },
     {
       "topic": "government",
@@ -250,7 +252,8 @@
           "path": "opendata/2026-12-03/government/links.csv.gz",
           "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/government/links.csv.gz"
         }
-      ]
+      ],
+      "release": "v2026-12-03"
     },
     {
       "topic": "history",
@@ -329,7 +332,8 @@
           "path": "opendata/2026-12-03/history/links.csv.gz",
           "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/history/links.csv.gz"
         }
-      ]
+      ],
+      "release": "v2026-12-03"
     },
     {
       "topic": "locations",
@@ -408,11 +412,12 @@
           "path": "opendata/2026-12-03/locations/links.csv.gz",
           "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/locations/links.csv.gz"
         }
-      ]
+      ],
+      "release": "v2026-12-03"
     },
     {
       "topic": "movies",
-      "updatedAt": "2026-11-30T07:36:05.846Z",
+      "updatedAt": "2026-12-05T18:51:41.312Z",
       "sources": [
         {
           "id": "wikidata",
@@ -435,59 +440,79 @@
       "files": [
         {
           "name": "entities.jsonl.gz",
-          "bytes": 18732940,
-          "sha256": "a1bc0a667df63ea8b84eb0533b61e919eef8749f04d563b238ce2fa0bc5b4296",
-          "rows": 316039,
+          "bytes": 26842781,
+          "sha256": "3c9cc2ce25ad337085234f2d11523ab9bf213d387a480a4fde0279b763b811c7",
+          "rows": 443492,
           "table": "entities",
-          "path": "opendata/2026-12-03/movies/entities.jsonl.gz",
-          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/movies/entities.jsonl.gz"
+          "url": "https://github.com/scrapetable/open-data/releases/download/movies-2026-12-07/movies-entities.jsonl.gz"
         },
         {
           "name": "entities.csv.gz",
-          "bytes": 17389735,
-          "sha256": "5d5c027ccb18415350ca5e03adf4c2ed4430ef378aeb6017fd6adb886a6760b6",
-          "rows": 316039,
+          "bytes": 24971323,
+          "sha256": "c1e608a1b820afb3365689d1e488e2e73144f44d1f697782af54c3ffd250e1ae",
+          "rows": 443492,
           "table": "entities",
-          "path": "opendata/2026-12-03/movies/entities.csv.gz",
-          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/movies/entities.csv.gz"
+          "url": "https://github.com/scrapetable/open-data/releases/download/movies-2026-12-07/movies-entities.csv.gz"
         },
         {
           "name": "claims.jsonl.gz",
-          "bytes": 28312520,
-          "sha256": "6c3c7316ece84e585dd4332fb3c557164060cfd7af10b4ba1fb911ba12a0f8a1",
-          "rows": 2098260,
+          "bytes": 51551328,
+          "sha256": "d92f92314ac04d609c7f29452e0717b691c21212152aae1adf3f8f060c378551",
+          "rows": 3977558,
           "table": "claims",
-          "path": "opendata/2026-12-03/movies/claims.jsonl.gz",
-          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/movies/claims.jsonl.gz"
+          "url": "https://github.com/scrapetable/open-data/releases/download/movies-2026-12-07/movies-claims.jsonl.gz"
         },
         {
           "name": "claims.csv.gz",
-          "bytes": 25892857,
-          "sha256": "17dd8f4ab15b11562cbae3ade7e6ea3eeeeab827926484968dce698e50264a15",
-          "rows": 2098260,
+          "bytes": 47105814,
+          "sha256": "bfd3ccb0a741145356b4fc9078eb35cadca94145af306828620656444f6fa23e",
+          "rows": 3977558,
           "table": "claims",
-          "path": "opendata/2026-12-03/movies/claims.csv.gz",
-          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/movies/claims.csv.gz"
+          "url": "https://github.com/scrapetable/open-data/releases/download/movies-2026-12-07/movies-claims.csv.gz"
         },
         {
           "name": "links.jsonl.gz",
-          "bytes": 68023133,
-          "sha256": "ab5d5ae798eb8869a07b775a8fedae7e95d8c4e8659f4d2d45fd5f3ab203eb35",
-          "rows": 3207273,
+          "bytes": 87197474,
+          "sha256": "a46f29dcb89c076b24327e36d0cf441f439b50f0d080d5eff939685126c731bd",
+          "rows": 4054846,
           "table": "links",
-          "path": "opendata/2026-12-03/movies/links.jsonl.gz",
-          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/movies/links.jsonl.gz"
+          "url": "https://github.com/scrapetable/open-data/releases/download/movies-2026-12-07/movies-links.jsonl.gz"
         },
         {
           "name": "links.csv.gz",
-          "bytes": 63199523,
-          "sha256": "5e8c51d354695417ec9c0447470c6fc1aca54b3b7507c75623f9a6ed5b929b4b",
-          "rows": 3207273,
+          "bytes": 81005294,
+          "sha256": "591da679a577e47695c1bebadb1592360c7fc697b4f6fefceddd8ecad179c037",
+          "rows": 4054846,
           "table": "links",
-          "path": "opendata/2026-12-03/movies/links.csv.gz",
-          "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/movies/links.csv.gz"
+          "url": "https://github.com/scrapetable/open-data/releases/download/movies-2026-12-07/movies-links.csv.gz"
+        },
+        {
+          "name": "entities.parquet",
+          "bytes": 29766029,
+          "sha256": "29d9a369b45df27a8e75777ac8a03e51cb95a9b4e61cbf06edc7b497034ef3ab",
+          "rows": 443492,
+          "table": "entities",
+          "url": "https://github.com/scrapetable/open-data/releases/download/movies-2026-12-07/movies-entities.parquet"
+        },
+        {
+          "name": "claims.parquet",
+          "bytes": 36041515,
+          "sha256": "c636ab91102ec5c30e126c8eb1fff19f5001601ff7fc0907c6b209da98fe1964",
+          "rows": 3977558,
+          "table": "claims",
+          "url": "https://github.com/scrapetable/open-data/releases/download/movies-2026-12-07/movies-claims.parquet"
+        },
+        {
+          "name": "links.parquet",
+          "bytes": 76421039,
+          "sha256": "d76d24b846c939d6e3aebec7822c98e720582c7adc99a19da35cb0bf6c424584",
+          "rows": 4054846,
+          "table": "links",
+          "url": "https://github.com/scrapetable/open-data/releases/download/movies-2026-12-07/movies-links.parquet"
         }
-      ]
+      ],
+      "version": "2026-12-07",
+      "release": "movies-2026-12-07"
     },
     {
       "topic": "permits",
@@ -566,7 +591,8 @@
           "path": "opendata/2026-12-03/permits/links.csv.gz",
           "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/permits/links.csv.gz"
         }
-      ]
+      ],
+      "release": "v2026-12-03"
     },
     {
       "topic": "research",
@@ -645,7 +671,8 @@
           "path": "opendata/2026-12-03/research/links.csv.gz",
           "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/research/links.csv.gz"
         }
-      ]
+      ],
+      "release": "v2026-12-03"
     },
     {
       "topic": "sports",
@@ -711,7 +738,8 @@
           "path": "opendata/2026-12-03/sports/links.csv.gz",
           "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/sports/links.csv.gz"
         }
-      ]
+      ],
+      "release": "v2026-12-03"
     },
     {
       "topic": "weather",
@@ -790,8 +818,8 @@
           "path": "opendata/2026-12-03/weather/links.csv.gz",
           "url": "https://scrapetable-data.scrapetable.workers.dev/file/opendata/2026-12-03/weather/links.csv.gz"
         }
-      ]
+      ],
+      "release": "v2026-12-03"
     }
-  ],
-  "release": "https://github.com/scrapetable/open-data/releases/tag/v2026-12-03"
+  ]
 }

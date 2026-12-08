@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
 title: "ScrapeTable Open Data"
 type: dataset
-version: "2026-12-03"
-date-released: "2026-12-03"
+version: "2026-12-07"
+date-released: "2026-12-07"
 url: "https://www.scrapetable.com/open-data"
 repository-code: "https://github.com/scrapetable/open-data"
 authors:
