@@ -2,6 +2,17 @@
 
 Every release, newest first. Each topic is released on its own.
 
+## companies 2026-12-08
+First release of this topic.
+
+| Table | Rows | Change |
+|---|---:|---:|
+| entities | 10 | new |
+| claims | 1,403 | new |
+| links | 0 | new |
+| facts | 280,430 | new |
+| filings | 201,034 | new |
+
 ## cars 2026-12-08
 Compared with [v2026-12-03](https://github.com/scrapetable/open-data/releases/tag/v2026-12-03).
 

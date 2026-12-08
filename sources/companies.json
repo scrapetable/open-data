@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sec-edgar",
+    "name": "SEC EDGAR",
+    "homepage": "https://www.sec.gov/edgar/search/",
+    "license": "public-domain",
+    "termsUrl": "https://www.sec.gov/privacy#dissemination",
+    "method": "api",
+    "cadence": "daily",
+    "description": "US public company filings and their XBRL financial data (data.sec.gov submissions and company facts APIs)."
+  }
+]

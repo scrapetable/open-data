@@ -1,6 +1,6 @@
 {
   "version": "2026-12-08",
-  "createdAt": "2026-12-08T03:36:05.914Z",
+  "createdAt": "2026-12-08T03:50:45.826Z",
   "readme": "https://github.com/scrapetable/open-data#readme",
   "topics": [
     {
@@ -129,6 +129,115 @@
       ],
       "version": "2026-12-08",
       "release": "cars-2026-12-08"
+    },
+    {
+      "topic": "companies",
+      "updatedAt": "2026-12-08T03:49:09.028Z",
+      "sources": [
+        {
+          "id": "sec-edgar",
+          "name": "SEC EDGAR",
+          "license": "public-domain",
+          "homepage": "https://www.sec.gov/edgar/search/"
+        }
+      ],
+      "excluded": {
+        "claims": 0,
+        "links": 0,
+        "reason": "Facts and links from sources without an open license (license \"source-terms\") are not included."
+      },
+      "files": [
+        {
+          "name": "entities.jsonl.gz",
+          "bytes": 1378,
+          "sha256": "3acf8273cb21fc871eced43cd1b1520b0d91bf9fa782c14eec8908c9d4e6bb6a",
+          "rows": 10,
+          "table": "entities",
+          "url": "https://github.com/scrapetable/open-data/releases/download/companies-2026-12-08/companies-entities.jsonl.gz"
+        },
+        {
+          "name": "entities.csv.gz",
+          "bytes": 1316,
+          "sha256": "c90275173ee7ca2e065fb5cfc2d3745d8b3db72109a4e1f221b13850fdeddb60",
+          "rows": 10,
+          "table": "entities",
+          "url": "https://github.com/scrapetable/open-data/releases/download/companies-2026-12-08/companies-entities.csv.gz"
+        },
+        {
+          "name": "claims.jsonl.gz",
+          "bytes": 17304,
+          "sha256": "e0e4c938498b669c5ee5313e5c2bf9e7902f31fc6424bc10140aceb5df026407",
+          "rows": 1403,
+          "table": "claims",
+          "url": "https://github.com/scrapetable/open-data/releases/download/companies-2026-12-08/companies-claims.jsonl.gz"
+        },
+        {
+          "name": "claims.csv.gz",
+          "bytes": 15653,
+          "sha256": "6a1f5f21e883c6dabbbad4528efd4121f26edd5543d97cb73baf64c68dbb78a2",
+          "rows": 1403,
+          "table": "claims",
+          "url": "https://github.com/scrapetable/open-data/releases/download/companies-2026-12-08/companies-claims.csv.gz"
+        },
+        {
+          "name": "links.jsonl.gz",
+          "bytes": 20,
+          "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+          "rows": 0,
+          "table": "links",
+          "url": "https://github.com/scrapetable/open-data/releases/download/companies-2026-12-08/companies-links.jsonl.gz"
+        },
+        {
+          "name": "links.csv.gz",
+          "bytes": 68,
+          "sha256": "cf2459a424c3890062f86120c75a4d3039b04254d9a01c97a146ca748cac36f1",
+          "rows": 0,
+          "table": "links",
+          "url": "https://github.com/scrapetable/open-data/releases/download/companies-2026-12-08/companies-links.csv.gz"
+        },
+        {
+          "name": "entities.parquet",
+          "bytes": 4900,
+          "sha256": "5a5a8a043a32b08afb392191a8c8440ce7006502b322c0739fc3a2a72ff8f61d",
+          "rows": 10,
+          "table": "entities",
+          "url": "https://github.com/scrapetable/open-data/releases/download/companies-2026-12-08/companies-entities.parquet"
+        },
+        {
+          "name": "claims.parquet",
+          "bytes": 14617,
+          "sha256": "673fc48825521540385ee072c17485427aab91706d3a82f9fd606c3c62f79423",
+          "rows": 1403,
+          "table": "claims",
+          "url": "https://github.com/scrapetable/open-data/releases/download/companies-2026-12-08/companies-claims.parquet"
+        },
+        {
+          "name": "links.parquet",
+          "bytes": 202,
+          "sha256": "306b23c69d8b491516a498dc81006a012ab9faa1f5376446c6e5c0d5dc647e26",
+          "rows": 0,
+          "table": "links",
+          "url": "https://github.com/scrapetable/open-data/releases/download/companies-2026-12-08/companies-links.parquet"
+        },
+        {
+          "name": "facts.parquet",
+          "table": "facts",
+          "rows": 280430,
+          "bytes": 1249309,
+          "sha256": "31b8cd280f69649b07733e11fedd4b05b0959ab5170b1b75728e0dcffd0c4e17",
+          "url": "https://github.com/scrapetable/open-data/releases/download/companies-2026-12-08/companies-facts.parquet"
+        },
+        {
+          "name": "filings.parquet",
+          "table": "filings",
+          "rows": 201034,
+          "bytes": 3405354,
+          "sha256": "f0836ad0884e55362f63d6cca7b2dc6902804138c19b47beee9f36293ab64adc",
+          "url": "https://github.com/scrapetable/open-data/releases/download/companies-2026-12-08/companies-filings.parquet"
+        }
+      ],
+      "version": "2026-12-08",
+      "release": "companies-2026-12-08"
     },
     {
       "topic": "elections",
